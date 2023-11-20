@@ -8,5 +8,7 @@ Visando enfatizar a característica de acessibilidade do projeto, destacamos alg
 
 A partir desses aspectos, realizamos duas análises de acessibilidade usando a ferramenta Lighthouse, disponível gratuitamente nos navegadores Google Chrome. Além de diagnosticar o status de acessibilidade, as análises abordaram outros aspectos, incluindo performance, boas práticas, SEO e Progressive Web App.
 
-Análise gerado no escopo DESKTOP:
+Análise gerado no escopo **DESKTOP**:
+
+![](https://github.com/samuelsant7/Site-IHC/blob/main/wiki_images/analise2.png)
 
