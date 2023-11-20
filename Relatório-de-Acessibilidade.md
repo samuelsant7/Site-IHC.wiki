@@ -10,7 +10,3 @@ A partir desses aspectos, realizamos duas análises de acessibilidade usando a f
 
 Análise gerado no escopo DESKTOP:
 
-![](![image](https://github.com/samuelsant7/Site-IHC/assets/151476635/a57f3bf8-e4f3-4568-a780-8168121ce0a0))
-
-a
-
